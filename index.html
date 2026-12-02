@@ -96,7 +96,7 @@
     <!-- Top Announcement Bar -->
     <div class="bg-gradient-to-r from-emerald-900 via-gold-600 to-emerald-900 text-slate-900 text-xs font-semibold py-2 px-4 text-center tracking-widest uppercase border-b border-gold-500/30 flex justify-between items-center px-6">
         <span class="hidden md:inline"><i class="fa-solid fa-truck-fast mr-2"></i> Free Express Shipping across India on Orders above ₹499</span>
-        <span class="mx-auto md:mx-0 font-serif font-bold text-emerald-950"><i class="fa-solid fa-shield-halved mr-1"></i> Authentic Herbal Formulations by Dr. Shelke | Kalyan West</span>
+        <span class="mx-auto md:mx-0 font-serif font-bold text-emerald-950"><i class="fa-solid fa-shield-halved mr-1"></i> Authentic Herbal Formulations by Dr. Shelke | Kalyan East</span>
         <div class="hidden md:flex items-center space-x-4 text-xs">
             <a href="tel:+918689958725" class="hover:text-emerald-950 transition"><i class="fa-solid fa-phone mr-1"></i> +91 8689958725</a>
             <span>|</span>
@@ -290,7 +290,7 @@
                             Official Merchant QR
                         </div>
                         <h3 class="font-serif text-lg font-bold text-white">DR. SHELKE HERBALCURE</h3>
-                        <p class="text-xs text-slate-400 mb-4">Kalyan West Botanical Dispensary</p>
+                        <p class="text-xs text-slate-400 mb-4">Kalyan East Botanical Dispensary</p>
 
                         <!-- Dynamic QR Canvas Container -->
                         <div class="bg-white p-4 rounded-2xl shadow-inner inline-block my-2 border-4 border-gold-400">
@@ -335,7 +335,7 @@
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="space-y-6">
                     <span class="text-gold-400 text-xs font-semibold uppercase tracking-widest">About The Manufacturer</span>
-                    <h2 class="font-serif text-3xl font-bold text-white">Pioneering Botanical Care in Kalyan West</h2>
+                    <h2 class="font-serif text-3xl font-bold text-white">Herbal Care Products Made in Kalyan East</h2>
                     <p class="text-slate-300 text-sm leading-relaxed">
                         Under the expert leadership of Dr. Shelke, our wellness center produces traditional Ayurvedic formulations using ethically sourced herbs, cold-pressed botanical oils, and organic essential extracts. Each product is formulated without harsh sulfates, parabens, or synthetic chemicals to deliver maximum therapeutic efficacy.
                     </p>
@@ -345,7 +345,7 @@
                             <i class="fa-solid fa-location-dot text-gold-400 text-lg mt-1"></i>
                             <div>
                                 <h5 class="text-white text-sm font-bold">Manufacturing Facility & Dispensary</h5>
-                                <p class="text-slate-400 text-xs">Kalyan West, Maharashtra - 421301, India</p>
+                                <p class="text-slate-400 text-xs">Kalyan East, Maharashtra - 421301, India</p>
                             </div>
                         </div>
                         <div class="flex items-start space-x-3">
@@ -421,7 +421,7 @@
 
                 <div>
                     <h4 class="font-serif text-white font-bold uppercase tracking-wider text-sm mb-4">Dispensary Contact</h4>
-                    <p class="text-slate-300">Kalyan West, Maharashtra, India</p>
+                    <p class="text-slate-300">Kalyan East, Maharashtra, India</p>
                     <p class="mt-2"><strong class="text-white">Phone:</strong> +91 8689958725</p>
                     <p><strong class="text-white">UPI:</strong> 8689958725@paytm</p>
                     <p><strong class="text-white">Email:</strong> drshelkeherbalcure@gmail.com</p>
@@ -430,7 +430,7 @@
 
             <div class="pt-8 border-t border-gold-500/20 text-center flex flex-col sm:flex-row justify-between items-center text-slate-500">
                 <p>&copy; 2026 DR. SHELKE HERBALCURE. All rights reserved.</p>
-                <p class="mt-2 sm:mt-0 text-slate-400"><i class="fa-solid fa-shield text-gold-400 mr-1"></i> Authentic Herbal Formulations | Kalyan West</p>
+                <p class="mt-2 sm:mt-0 text-slate-400"><i class="fa-solid fa-shield text-gold-400 mr-1"></i> Authentic Herbal Formulations | Kalyan East</p>
             </div>
         </div>
     </footer>
@@ -503,7 +503,7 @@
                     </div>
                     <div>
                         <h3 class="font-serif text-lg font-bold text-white">Scan Barcode / Pay UPI</h3>
-                        <p class="text-xs text-gold-300">DR. SHELKE HERBALCURE | Kalyan West</p>
+                        <p class="text-xs text-gold-300">DR. SHELKE HERBALCURE | Kalyan East</p>
                     </div>
                 </div>
                 <button onclick="closePaymentModal()" class="text-slate-400 hover:text-white p-2">
@@ -635,7 +635,7 @@
                         </div>
                         <div class="relative">
                             <div class="absolute -left-[31px] top-0 w-4 h-4 rounded-full bg-gold-500 border-2 border-emerald-950"></div>
-                            <h5 class="text-xs font-bold text-white">Kalyan West Botanical Processing</h5>
+                            <h5 class="text-xs font-bold text-white">Kalyan East Botanical Processing</h5>
                             <p class="text-[10px] text-slate-400">Herbal preparation & quality inspection</p>
                         </div>
                         <div class="relative">
@@ -685,81 +685,46 @@
         // Products Database
         const products = [
             {
-                id: 1,
-                name: "He & She Premium Herbal Hair Oil",
-                price: 499,
-                originalPrice: 699,
-                category: "hair",
-                icon: "fa-bottle-droplet",
-                badge: "Bestseller",
-                description: "Therapeutic herbal hair oil enriched with 18 pure botanical extracts for deep scalp nourishment, hair regrowth, and stopping dandruff.",
-                ingredients: "Amla, Bhringraj, Brahmi, Coconut Oil, Sesame Seed, Hibiscus Extracts."
+                id: 1, name: "He & She Premium Herbal Hair Oil", price: 499, originalPrice: 499,
+                image: "he-and-she.png", category: "hair", icon: "fa-bottle-droplet", badge: "Bestseller",
+                description: "Herbal hair oil for your regular hair-care routine.",
+                ingredients: "Please check the product label for the complete ingredient list and directions."
             },
             {
-                id: 2,
-                name: "Herbal Care Soap (Neem, Rose, Charcoal, Ubtan)",
-                price: 75,
-                originalPrice: 120,
-                category: "skincare",
-                icon: "fa-soap",
-                badge: "Popular",
-                description: "Handcrafted natural herbal soap bars available in Neem, Rose, Activated Charcoal, and Traditional Ubtan for glowing skin.",
-                ingredients: "Organic Neem Oil, Wild Rose Water, Activated Coconut Charcoal, Turmeric & Sandalwood."
+                id: 2, name: "Herbal Soap", price: 70, originalPrice: 70,
+                image: "herbal-soap.png", category: "skincare", icon: "fa-soap", badge: "Herbal Care",
+                description: "Herbal soap for everyday cleansing.",
+                ingredients: "Please check the product label for the complete ingredient list and directions."
             },
             {
-                id: 3,
-                name: "Vitamin E Softgel Capsules",
-                price: 99,
-                originalPrice: 150,
-                category: "supplements",
-                icon: "fa-capsules",
-                badge: "Pure Grade",
-                description: "High-potency botanical Vitamin E softgels for vibrant skin glow, cell repair, and hair strand strengthening.",
-                ingredients: "Pure Natural Tocopheryl Acetate, Wheatgerm Oil."
+                id: 3, name: "Vitamin E Tablets", price: 175, originalPrice: 175,
+                image: "vitamin-e.png", category: "supplements", icon: "fa-capsules", badge: "Vitamin E",
+                description: "Vitamin E supplement. Use according to the product label or professional advice.",
+                ingredients: "Please check the product label for the complete ingredient list and directions."
             },
             {
-                id: 4,
-                name: "Multivitamin Tablets",
-                price: 195,
-                originalPrice: 250,
-                category: "supplements",
-                icon: "fa-tablets",
-                badge: "Daily Care",
-                description: "Essential daily botanical multivitamin formulation for boosting immunity, energy levels, and vital tissue health.",
-                ingredients: "Ginseng, Ashwagandha, Essential Vitamins & Minerals."
+                id: 4, name: "Multivitamin Tablets", price: 290, originalPrice: 290,
+                image: "multivitamin.png", category: "supplements", icon: "fa-tablets", badge: "Multivitamin",
+                description: "Multivitamin supplement. Use according to the product label or professional advice.",
+                ingredients: "Please check the product label for the complete ingredient list and directions."
             },
             {
-                id: 5,
-                name: "Herbal Hair Serum",
-                price: 240,
-                originalPrice: 320,
-                category: "hair",
-                icon: "fa-pump-soap",
-                badge: "Frizz Free",
-                description: "Lightweight, non-greasy botanical hair serum that restores shine, protects against heat, and controls split ends.",
-                ingredients: "Argan Extract, Jojoba Oil, Essential Herbal Botanical Oils."
+                id: 5, name: "Herbal Hair Serum", price: 240, originalPrice: 240,
+                image: "hair-range.png", category: "hair", icon: "fa-pump-soap", badge: "Hair Care",
+                description: "Hair serum for your regular hair-care routine.",
+                ingredients: "Please check the product label for the complete ingredient list and directions."
             },
             {
-                id: 6,
-                name: "Herbal Shampoo",
-                price: 299,
-                originalPrice: 399,
-                category: "hair",
-                icon: "fa-shower",
-                badge: "Sulfate Free",
-                description: "Gentle cleanser formulated with Shikakai and Reetha to gently wash hair without stripping natural scalp moisture.",
-                ingredients: "Shikakai, Reetha, Aloe Vera, Botanical Herbs."
+                id: 6, name: "Herbal Shampoo", price: 299, originalPrice: 299,
+                image: "hair-range.png", category: "hair", icon: "fa-shower", badge: "Hair Care",
+                description: "Herbal shampoo for your regular hair-care routine.",
+                ingredients: "Please check the product label for the complete ingredient list and directions."
             },
             {
-                id: 7,
-                name: "Herbal Hair Colour",
-                price: 299,
-                originalPrice: 450,
-                category: "hair",
-                icon: "fa-paintbrush",
-                badge: "100% Natural",
-                description: "Ammonia-free organic herbal henna and indigo hair color blend for rich, natural dark coverage and conditioning.",
-                ingredients: "Pure Henna Leaves, Indigo Powder, Amla, Shikakai."
+                id: 7, name: "Herbal Hair Colour", price: 75, originalPrice: 75,
+                image: "hair-range.png", category: "hair", icon: "fa-paintbrush", badge: "Hair Care",
+                description: "Herbal hair colour. Follow the product label and perform a patch test as directed.",
+                ingredients: "Please check the product label for the complete ingredient list and directions."
             }
         ];
 
@@ -792,8 +757,8 @@
                             </button>
                         </div>
                         
-                        <div class="w-20 h-20 rounded-2xl bg-emerald-900/80 border border-gold-500/30 mx-auto flex items-center justify-center my-4 group-hover:scale-110 transition-transform duration-300 shadow-xl">
-                            <i class="fa-solid ${product.icon} text-3xl text-gold-400"></i>
+                        <div class="w-full h-48 rounded-2xl bg-white border border-gold-500/30 mx-auto flex items-center justify-center my-4 overflow-hidden shadow-xl group-hover:scale-[1.02] transition-transform duration-300">
+                            <img src="./${product.image}" alt="${product.name}" class="w-full h-full object-contain p-3" loading="lazy" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=&quot;fa-solid ${product.icon} text-4xl text-emerald-900&quot; aria-hidden=&quot;true&quot;></i>';">
                         </div>
 
                         <h3 class="font-serif text-lg font-bold text-white text-center mt-2">${product.name}</h3>
@@ -804,7 +769,6 @@
                         <div class="flex items-center justify-between mb-4">
                             <div>
                                 <span class="font-serif text-xl font-bold text-gold-400">₹${product.price}</span>
-                                <span class="text-slate-500 line-through text-xs ml-1">₹${product.originalPrice}</span>
                             </div>
                             <span class="text-[10px] text-emerald-400 bg-emerald-900 px-2 py-0.5 rounded font-semibold">In Stock</span>
                         </div>
@@ -1016,7 +980,7 @@
                 <p><span class="text-slate-400">Mobile:</span> ${phone}</p>
                 <p><span class="text-slate-400">UTR / Ref No:</span> ${utr}</p>
                 <p><span class="text-slate-400">Amount Paid:</span> ₹${currentCheckoutTotal}</p>
-                <p><span class="text-slate-400">Dispensary:</span> Kalyan West, MH</p>
+                <p><span class="text-slate-400">Dispensary:</span> Kalyan East, MH</p>
                 <p><span class="text-slate-400">Status:</span> <span class="text-green-400">Payment Logged & Verified</span></p>
             `;
 
@@ -1049,15 +1013,14 @@
             const container = document.getElementById('quickViewContent');
             
             container.innerHTML = `
-                <div class="w-full aspect-square bg-emerald-950 rounded-2xl border border-gold-500/30 flex items-center justify-center p-6">
-                    <i class="fa-solid ${product.icon} text-7xl text-gold-400"></i>
+                <div class="w-full aspect-square bg-white rounded-2xl border border-gold-500/30 flex items-center justify-center p-4 overflow-hidden">
+                    <img src="./${product.image}" alt="${product.name}" class="w-full h-full object-contain" loading="lazy" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=&quot;fa-solid ${product.icon} text-7xl text-emerald-900&quot; aria-hidden=&quot;true&quot;></i>';">
                 </div>
                 <div class="space-y-4 text-left">
                     <span class="bg-gold-500/20 text-gold-400 text-[10px] font-bold px-2.5 py-1 rounded uppercase tracking-widest">${product.badge}</span>
                     <h3 class="font-serif text-2xl font-bold text-white">${product.name}</h3>
                     <div class="flex items-center space-x-3">
                         <span class="font-serif text-2xl font-extrabold text-gold-400">₹${product.price}</span>
-                        <span class="text-slate-500 line-through text-sm">₹${product.originalPrice}</span>
                     </div>
                     <p class="text-slate-300 text-xs leading-relaxed">${product.description}</p>
                     <div class="bg-emerald-900/50 p-3 rounded-xl border border-gold-500/20">
